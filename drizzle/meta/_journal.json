@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797671065903,
+      "tag": "0000_previous_william_stryker",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797740098130,
+      "tag": "0001_add_login_attempts",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797740193870,
+      "tag": "0002_financial_integrity",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1797740324271,
+      "tag": "0003_add_indexes",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1797750347934,
+      "tag": "0004_add_token_version",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1797751698180,
+      "tag": "0005_add_transaction_audits",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1797752521186,
+      "tag": "0006_add_idempotency_key",
+      "breakpoints": true
+    }
+  ]
+}

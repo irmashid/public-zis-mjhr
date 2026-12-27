@@ -1,0 +1,22 @@
+name = "zis-mjhr"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Jangan simpan secret (seperti JWT_SECRET) di file ini.
+# Untuk lokal: simpan di .dev.vars (lihat .dev.vars.example).
+# Untuk produksi: jalankan `npx wrangler pages secret put JWT_SECRET --project-name=zis-mjhr`.
+
+[[d1_databases]]
+binding = "DB"
+database_name = "zis-mjhr-db"
+# Ganti nilai di bawah dengan database_id hasil perintah:
+#   npx wrangler d1 create zis-mjhr-db
+database_id = "YOUR_D1_DATABASE_ID"
+# Menerapkan seluruh file SQL di drizzle/ secara berurutan (termasuk migrasi manual 0007+).
+migrations_dir = "drizzle"
+
+[vars]
+APP_ENV = "production"
+# Ganti dengan origin kanonik produksi (HTTPS, tanpa trailing slash) saat deploy:
+APP_ORIGIN = "https://YOUR_PRODUCTION_DOMAIN"

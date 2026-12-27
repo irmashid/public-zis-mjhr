@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="380" role="img" aria-label="Sistem Manajemen ZIS Masjid Jami' Hidayaturrahmah">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#062717" />
+      <stop offset="50%" stop-color="#0F5132" />
+      <stop offset="100%" stop-color="#0B3D26" />
+    </linearGradient>
+
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A7428" stop-opacity="0" />
+      <stop offset="50%" stop-color="#DFC076" stop-opacity="1" />
+      <stop offset="100%" stop-color="#9A7428" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="380" rx="20" ry="20" />
+    </clipPath>
+
+    <!-- Pola geometris bintang delapan Islami halus -->
+    <pattern id="islamicPattern" width="64" height="64" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1">
+        <rect x="16" y="16" width="32" height="32" />
+        <rect x="16" y="16" width="32" height="32" transform="rotate(45 32 32)" />
+        <circle cx="32" cy="32" r="4" />
+      </g>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Latar utama -->
+    <rect width="1200" height="380" fill="url(#bg)" />
+    <rect width="1200" height="380" fill="url(#islamicPattern)" />
+
+    <!-- Cahaya dekoratif lembut -->
+    <circle cx="150" cy="60" r="240" fill="#1F7A4D" fill-opacity="0.22">
+      <animate attributeName="r" values="225;265;225" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="fill-opacity" values="0.18;0.28;0.18" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1070" cy="330" r="260" fill="#9A7428" fill-opacity="0.18">
+      <animate attributeName="r" values="245;290;245" dur="9s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Shimmer sweep halus -->
+    <rect x="-320" y="0" width="300" height="380" fill="url(#shimmer)" transform="skewX(-20)">
+      <animate attributeName="x" values="-380;1460" dur="6.5s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Siluet kubah dan bulan sabit di kanan -->
+    <g transform="translate(940, 74) scale(1.38)" opacity="0.24">
+      <path d="M55,155 L55,112 C55,78 90,62 90,34 C90,62 125,78 125,112 L125,155 Z" fill="#DFC076" />
+      <rect x="42" y="152" width="96" height="12" rx="3" fill="#DFC076" />
+      <path d="M108,18 C96,18 87,27 87,38 C87,49 96,58 108,58 C100,54 96,46 96,38 C96,30 100,22 108,18 Z" fill="#FFFFFF" opacity="0.9">
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="4s" repeatCount="indefinite" />
+      </path>
+    </g>
+
+    <!-- Bintang twinkle halus -->
+    <circle cx="920" cy="86" r="3" fill="#DFC076">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1125" cy="112" r="2.4" fill="#FFFFFF">
+      <animate attributeName="opacity" values="0.8;0.15;0.8" dur="2.7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="860" cy="158" r="2.2" fill="#DFC076">
+      <animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.8s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Badge status animasi pulse -->
+    <g transform="translate(64, 58)">
+      <rect width="468" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.12" stroke="#DFC076" stroke-opacity="0.45" stroke-width="1.5" />
+      <circle cx="28" cy="23" r="6.5" fill="#4ADE80">
+        <animate attributeName="r" values="6;8;6" dur="2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="28" cy="23" r="6.5" fill="#4ADE80" fill-opacity="0.4">
+        <animate attributeName="r" values="6;14;6" dur="2s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0.5;0;0.5" dur="2s" repeatCount="indefinite" />
+      </circle>
+      <text x="48" y="29.5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18.5" font-weight="600" letter-spacing="0.9" fill="#F8F9F7">
+        CLOUDFLARE PAGES &amp; D1 • FREE TIER
+      </text>
+    </g>
+
+    <!-- Judul utama -->
+    <text x="64" y="182" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="68" font-weight="700" fill="#FFFFFF" letter-spacing="-0.8">
+      Sistem Manajemen ZIS
+    </text>
+
+    <!-- Subjudul -->
+    <text x="64" y="232" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="32" font-weight="500" fill="#DFC076">
+      Masjid Jami' Hidayaturrahmah
+    </text>
+
+    <!-- Deskripsi singkat (2 baris agar tetap terbaca besar di mobile) -->
+    <text x="64" y="280" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" fill="#DCE6DF">
+      Pencatatan Zakat Fitrah (Uang &amp; Beras), Zakat Mal, dan Infaq
+    </text>
+    <text x="64" y="312" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" fill="#DCE6DF">
+      Kwitansi A5 Landscape • Laporan Rekap PDF A4 &amp; Excel
+    </text>
+
+    <!-- Garis aksen emas bawah -->
+    <rect x="64" y="340" width="680" height="3" fill="url(#goldLine)" />
+  </g>
+</svg>

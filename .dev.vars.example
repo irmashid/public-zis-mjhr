@@ -1,0 +1,11 @@
+# Salin file ini menjadi .dev.vars untuk pengembangan lokal.
+# Jangan pernah meng-commit .dev.vars ke repositori git.
+#
+# JWT_SECRET: wajib minimal 32 karakter acak untuk signing JWT sesi dan step-up.
+# Generate dengan Node:
+#   node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+JWT_SECRET=
+# APP_ENV: gunakan "development" di lokal (cookie tanpa prefix __Host-, Secure dimatikan untuk HTTP).
+APP_ENV=development
+# APP_ORIGIN: origin frontend lokal untuk validasi CSRF dan URL absolut OG.
+APP_ORIGIN=http://localhost:5173

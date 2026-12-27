@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --bg-shell: #0F3D2E;
+  --bg-canvas: #E2E6E3;
+  --bg-panel: #FFFFFF;
+  --bg-subtle: #E6EAE6;
+  --border-outer: #9FA9A2;
+  --border-inner: #D6DDD8;
+  --text-primary: #1B2620;
+  --text-secondary: #44514A;
+  --text-muted: #55625B;
+  --brand-primary: #107E3E;
+  --brand-primary-hover: #0D6431;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    /* Aman untuk @media print karena ReceiptPrint & ReportPrint memakai satuan eksplisit pt/mm. */
+    font-size: 12px;
+  }
+
+  :focus-visible {
+    outline: 2px solid #107E3E;
+    outline-offset: 1px;
+  }
+
+  input:not([type="checkbox"]):not([type="radio"]):not(:disabled):focus,
+  select:not(:disabled):focus,
+  textarea:not(:disabled):focus {
+    background-color: #FFFCE8;
+    border-color: #107E3E;
+  }
+}
+
+@media print {
+  body {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
